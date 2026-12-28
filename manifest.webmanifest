@@ -6,7 +6,7 @@
     {
       "purpose": "any",
       "sizes": "any",
-      "src": "icons/icon.svg",
+      "src": "icons/icon.svg?v=2",
       "type": "image/svg+xml"
     }
   ],
