@@ -1,0 +1,19 @@
+{
+  "background_color": "#faf6ef",
+  "description": "写真や画像の上に文字や図形、手書きを置いて、画像やPDFで保存できる道具です。",
+  "display": "standalone",
+  "icons": [
+    {
+      "purpose": "any",
+      "sizes": "any",
+      "src": "icons/icon.svg",
+      "type": "image/svg+xml"
+    }
+  ],
+  "lang": "ja",
+  "name": "画像に書き込み",
+  "scope": ".",
+  "short_name": "画像に書き込み",
+  "start_url": ".",
+  "theme_color": "#faf6ef"
+}
